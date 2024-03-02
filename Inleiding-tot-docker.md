@@ -14,21 +14,18 @@ Een concreet voorbeeld van het gebruik van Docker is het draaien van een webappl
 Met Docker kun je deze applicatie eenvoudig in containers draaien, waardoor het gemakkelijker wordt om de ontwikkeling, het testen en de implementatie te beheren.
 
 ## Waarom Docker gebruiken?
-Er zijn verschillende redenen waarom je Docker zou kunnen gebruiken:
 
-Portabiliteit: Met Docker kunnen applicaties worden verpakt in containers, die op vrijwel elk platform kunnen worden uitgevoerd, van lokale ontwikkelomgevingen tot cloudomgevingen. Dit zorgt voor consistentie en portabiliteit, wat betekent dat je dezelfde container kunt gebruiken tijdens ontwikkeling, testen en implementatie.
+Stel je voor dat je naar school gaat en je lunch wilt meenemen. In plaats van je lunch los in je tas te stoppen, stop je het in een lunchbox. Deze lunchbox is handig omdat het alles bevat wat je nodig hebt voor je lunch - een broodje, een appel, wat snacks, en misschien zelfs een drankje. Het houdt alles netjes bij elkaar en voorkomt dat je lunch door elkaar raakt.
 
-Isolatie: Docker-containers bieden een geïsoleerde omgeving voor het uitvoeren van applicaties. Hierdoor kunnen applicaties onafhankelijk van elkaar worden uitgevoerd zonder dat ze elkaar beïnvloeden of conflicteren met de onderliggende infrastructuur. Dit helpt bij het voorkomen van compatibiliteitsproblemen en het minimaliseren van 'dependency hell'.
+Nu kun je Docker vergelijken met deze lunchbox:
 
-Schaalbaarheid: Docker maakt het gemakkelijk om applicaties op te schalen door simpelweg meer instanties van een container te starten. Dit kan handmatig worden gedaan of geautomatiseerd worden met tools zoals Docker Swarm of Kubernetes.
+De lunchbox zelf: Dit is als een Docker-container. Het is een afgesloten doos waarin alles wat je nodig hebt voor je lunch zit - je eten, bestek, en zelfs misschien een servet. Deze container is draagbaar en kan gemakkelijk worden meegenomen waar je maar wilt.
 
-Efficiënt resourcegebruik: Containers delen het besturingssysteemkernel van de host, waardoor ze minder resources verbruiken dan traditionele virtuele machines. Dit maakt het mogelijk om meer applicaties op dezelfde hardware te draaien, waardoor de kosten worden verlaagd en de efficiëntie wordt verhoogd.
+Het eten in de lunchbox: Dit zijn als de applicaties en software die je wilt uitvoeren. In plaats van je applicaties op een "naakte" computer te installeren, verpak je ze in Docker-containers. Deze containers bevatten alles wat nodig is om de applicaties uit te voeren, zoals code, bibliotheken, en instellingen.
 
-Snelle implementatie: Docker maakt gebruik van images en containers, die snel kunnen worden gemaakt, gedistribueerd en gestart. Hierdoor kunnen ontwikkelaars en operators snel nieuwe versies van applicaties implementeren en updates doorvoeren zonder lange downtijden.
+Het gemak van alles bij elkaar hebben: Net zoals de lunchbox alles bij elkaar houdt voor je lunch, houdt Docker alles bij elkaar voor je applicaties. Het zorgt ervoor dat alles wat nodig is om je applicaties te laten draaien, geïsoleerd blijft van de rest van je systeem. Dit voorkomt conflicten en zorgt voor een consistente werking, ongeacht waar je de applicaties uitvoert - op je laptop, in een datacenter, of in de cloud.
 
-DevOps-integratie: Docker past goed bij DevOps-praktijken vanwege de mogelijkheid om de ontwikkeling, tests en implementatie van applicaties te automatiseren. Dit helpt bij het creëren van een consistente en betrouwbare software-leveringspijplijn.
-
-Kortom, Docker biedt een gestandaardiseerde en geïsoleerde manier om applicaties te ontwikkelen, te testen en te implementeren, wat leidt tot verbeterde portabiliteit, efficiëntie en schaalbaarheid van softwaretoepassingen.
+Dus, net zoals een lunchbox je lunch georganiseerd en draagbaar maakt, maakt Docker je software georganiseerd en draagbaar, wat het gemakkelijker maakt om te ontwikkelen, testen en implementeren, waar je ook bent.
 
 
 ## Belangrijkste concepten van Docker:
