@@ -8,3 +8,6 @@ Mijn naam is Tom Drossart. Ik ben een student bij UCLL voor het graduaat program
 Tijdens mijn avontuur ga ik opdrachten krijgen voor allerlei vakken zoals IT Landscape waarbij ik gebruik ga maken van GitHub. Hier komen mijn mijn school opdrachten en projecten terecht zodat deze makkelijker zijn om op te slaan en om later te bewerken.
 
 Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
+
+![Dit ben ik!](https://avatars.githubusercontent.com/u/160470532?v=4)
+
