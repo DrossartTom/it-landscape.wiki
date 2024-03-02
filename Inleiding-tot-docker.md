@@ -2,6 +2,7 @@
 
 ## Wat is docker?
 
+
 Docker is een platform voor het ontwikkelen, verzenden en uitvoeren van applicaties binnen containers. 
 
 Containers zijn lichtgewicht en draagbare virtuele omgevingen die alle benodigde software en instellingen bevatten om een ​​applicatie uit te voeren. Docker wordt gebruikt om applicaties te isoleren, zodat ze consistent kunnen werken in verschillende omgevingen, van de ontwikkeling tot productie.
@@ -12,7 +13,6 @@ Een concreet voorbeeld van het gebruik van Docker is het draaien van een webappl
 
 Met Docker kun je deze applicatie eenvoudig in containers draaien, waardoor het gemakkelijker wordt om de ontwikkeling, het testen en de implementatie te beheren.
 
-![](https://blog.codewithdan.com/wp-content/uploads/2023/06/Docker-Logo.png)
 
 ## Belangrijkste concepten van Docker:
 
