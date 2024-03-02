@@ -1,7 +1,4 @@
-Welcome to the IT-Landscape-Project wiki!
-
-# Home
-## Introductie
+# Introductie
 Hoi iedereen!
 Mijn naam is Tom Drossart. Ik ben een student bij UCLL voor het graduaat programmeren.
 
