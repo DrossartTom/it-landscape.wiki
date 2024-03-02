@@ -12,5 +12,7 @@ De informatie die ik met je deel is aangevuld met dagdagelijkse voorbeelden. Aan
 Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
 
 ![Dit ben ik!](https://avatars.githubusercontent.com/u/160470532?v=4)
-Dat ben ik!
+
+
+^Dat ben ik!
 
