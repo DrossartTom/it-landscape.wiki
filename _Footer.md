@@ -1,6 +1,6 @@
 ©Tom Drossart
 
-Officiële Docker-documentatie: https://docs.docker.com/
+Officiële Docker-documentatie: https://www.docker.com/101-tutorial/
 
 Docker Hub: https://hub.docker.com/
 
