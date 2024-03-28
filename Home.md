@@ -10,8 +10,8 @@ Het doel is om bij te leren en om het leuk te houden.
 
 Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
 
-![Dit ben ik!](https://avatars.githubusercontent.com/u/160470532?v=4)
 
-^ WOW hete tijger!
+
+
 
 
