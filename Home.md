@@ -12,7 +12,11 @@ Het doel is om bij te leren en om het leuk te houden.
 Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
 
 ## Hoofdstukken
-**Docker introductie**
+[Docker Introductie](https://github.com/DrossartTom/IT-Landscape/wiki/1.-1-Inleiding-tot-docker)
+
+**CMS WordPress**
+
+**MongoDB**
 
 
 
