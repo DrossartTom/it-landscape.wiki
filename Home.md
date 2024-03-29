@@ -16,7 +16,7 @@ Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
 
 [CMS WordPress](https://github.com/DrossartTom/IT-Landscape/wiki/2.1-CMS)
 
-[MongoDB](https://github.com/DrossartTom/IT-Landscape/wiki/MongoDB)
+[MongoDB](https://github.com/DrossartTom/IT-Landscape/wiki/3.0-MongoDB)
 
 
 
