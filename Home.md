@@ -18,6 +18,8 @@ Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
 
 [MongoDB](https://github.com/DrossartTom/IT-Landscape/wiki/3.1-MongoDB)
 
+[CI/CD pipeline](https://github.com/DrossartTom/IT-Landscape/wiki/4.1-CI-CD-pipeline)
+
 
 
 
