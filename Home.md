@@ -12,11 +12,14 @@ Het doel is om bij te leren en om het leuk te houden.
 Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
 
 ## Hoofdstukken
-[Docker Introductie](https://github.com/DrossartTom/IT-Landscape/wiki/1.-1-Inleiding-tot-docker)
+[Docker Introductie](https://github.com/DrossartTom/IT-Landscape/wiki/1.1-Inleiding-tot-docker)
 
-[CMS WordPress](https://github.com/DrossartTom/IT-Landscape/wiki/2.0-CMS)
+[CMS WordPress](https://github.com/DrossartTom/IT-Landscape/wiki/2.1-CMS)
 
-[MongoDB](https://github.com/DrossartTom/IT-Landscape/wiki/3.0-MongoDB)
+[MongoDB](https://github.com/DrossartTom/IT-Landscape/wiki/3.1-MongoDB)
+
+[CI/CD pipeline](https://github.com/DrossartTom/IT-Landscape/wiki/4.1-CI CD pipeline)
+
 
 
 
