@@ -14,7 +14,7 @@ Alvast bedankt voor je interesse en welkom bij het vak IT landscape!
 ## Hoofdstukken
 [Docker Introductie](https://github.com/DrossartTom/IT-Landscape/wiki/1.-1-Inleiding-tot-docker)
 
-[CMS WordPress](https://github.com/DrossartTom/IT-Landscape/wiki/2.1-CMS)
+[CMS WordPress](https://github.com/DrossartTom/IT-Landscape/wiki/2.0-CMS)
 
 [MongoDB](https://github.com/DrossartTom/IT-Landscape/wiki/3.0-MongoDB)
 
