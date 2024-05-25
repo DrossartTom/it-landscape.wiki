@@ -9,3 +9,5 @@ Docker Compose-documentatie: https://docs.docker.com/compose/
 WordPress in docker: https://hub.docker.com/_/wordpress
 
 MongoDB in docker: https://hub.docker.com/_/mongo
+
+GitHub actions: https://github.blog/2022-02-02-build-ci-cd-pipeline-github-actions-four-steps/
