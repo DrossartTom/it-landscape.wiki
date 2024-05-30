@@ -25,10 +25,7 @@ Het toepassen van deze technologieën en tools biedt een solide basis voor het n
 Ik wil iedereen bedanken voor hun toewijding en actieve deelname gedurende deze cursus. Ik hoop dat de kennis en vaardigheden die jullie hebben opgedaan, van grote waarde zullen zijn in jullie verdere carrière.
 
 
-IT LANDSCAPE
-
+**IT LANDSCAPE**
 een project van UCLL 2023-2024
-
 Student: Tom Drossart
-
 Lector: Bart Thumas
