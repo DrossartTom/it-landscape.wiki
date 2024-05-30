@@ -26,6 +26,9 @@ Ik wil iedereen bedanken voor hun toewijding en actieve deelname gedurende deze 
 
 
 IT LANDSCAPE
+
 een project van UCLL 2023-2024
+
 Student: Tom Drossart
+
 Lector: Bart Thumas
