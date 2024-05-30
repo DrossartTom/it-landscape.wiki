@@ -15,11 +15,12 @@ MongoDB, een NoSQL-database, heeft ons inzicht gegeven in de flexibiliteit en sc
 Het opzetten van Continuous Integration en Continuous Deployment (CI/CD) pipelines met GitHub heeft ons laten zien hoe we softwareontwikkeling kunnen automatiseren en versnellen. We hebben GitHub Actions gebruikt om workflows te definiëren die automatisch code bouwen, testen en implementeren. Deze automatisering verhoogt de efficiëntie, betrouwbaarheid en snelheid van softwarelevering, waardoor teams sneller op veranderingen kunnen reageren en hogere kwaliteit software kunnen leveren.
 
 ## Belangrijke Lessen
-**Containerisatie en Isolatie:** Door het werken met Docker hebben we de voordelen van containerisatie en de rol ervan in moderne DevOps-praktijken geleerd.
-Efficiënt Contentbeheer: Het gebruik van CMS heeft ons laten zien hoe organisaties hun digitale inhoud effectief kunnen beheren en publiceren.
+**Containerisatie en Isolatie:**  Door het werken met Docker hebben we de voordelen van containerisatie en de rol ervan in moderne DevOps-praktijken geleerd.
+Efficiënt Contentbeheer:  Het gebruik van CMS heeft ons laten zien hoe organisaties hun digitale inhoud effectief kunnen beheren en publiceren.
 Flexibele Databases: MongoDB heeft ons inzicht gegeven in de voordelen van NoSQL-databases voor het beheren van grote hoeveelheden ongestructureerde data.
-**Automatisering van Softwarelevering:** CI/CD pipelines met GitHub hebben ons geleerd hoe automatisering kan bijdragen aan snellere en betrouwbaardere softwarelevering.
-Toekomstperspectief
+**Automatisering van Softwarelevering:**  CI/CD pipelines met GitHub hebben ons geleerd hoe automatisering kan bijdragen aan snellere en betrouwbaardere softwarelevering.
+
+## Toekomstperspectief
 Het toepassen van deze technologieën en tools biedt een solide basis voor het navigeren door het dynamische IT-landschap. Door continu te leren en zich aan te passen aan nieuwe ontwikkelingen, kunnen we als professionals bijdragen aan innovatieve en efficiënte IT-oplossingen binnen onze organisaties.
 
 Ik wil iedereen bedanken voor hun toewijding en actieve deelname gedurende deze cursus. Ik hoop dat de kennis en vaardigheden die jullie hebben opgedaan, van grote waarde zullen zijn in jullie verdere carrière.
