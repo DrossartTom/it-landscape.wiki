@@ -32,5 +32,5 @@ een project van UCLL 2023-2024
 
 Student: Tom Drossart
 
-Lector: Bart Thumas
+Lector: Bart Thumas & Artus Vrancken
 
